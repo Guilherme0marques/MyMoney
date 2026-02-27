@@ -35,8 +35,8 @@ Ao executar o projeto, o menu interativo será exibido no terminal:
 ###  Tecnologias Utilizadas
 - Node.js
 - JavaScript (ES6+)
-- Módulo nativo fs
-- Módulo readline
+- Módulo nativo `fs`
+- Módulo `readline`
 - JSON para persistência de dados
 - CommonJS
 
