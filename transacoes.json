@@ -1,0 +1,10 @@
+[
+  {
+    "tipo": "receita",
+    "descricao": "compra da semana",
+    "categoria": "alimentação",
+    "valor": 500,
+    "mes": 2,
+    "dataCriacao": "2026-02-27T17:47:12.038Z"
+  }
+]
